@@ -1,0 +1,9 @@
+.badge { display: inline-flex; align-items: center; gap: 6px; padding: 3px 9px; border-radius: var(--r-pill); font-size: var(--fs-xs); font-weight: 600; line-height: 1.35; white-space: nowrap; }
+.dot { width: 6px; height: 6px; border-radius: 50%; background: currentColor; flex: none; }
+.neutral { background: var(--c-neutral-bg); color: #334155; }
+.success { background: var(--c-success-bg); color: var(--c-success); }
+.warning { background: var(--c-warning-bg); color: var(--c-warning); }
+.danger { background: var(--c-danger-bg); color: var(--c-danger); }
+.info { background: var(--c-info-bg); color: var(--c-info); }
+.brand { background: var(--c-brand-50); color: var(--c-brand-700); }
+.outline { background: var(--c-surface); color: #334155; border: 1px solid var(--c-control); }

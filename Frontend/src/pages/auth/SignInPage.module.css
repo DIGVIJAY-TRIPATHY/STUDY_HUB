@@ -1,0 +1,10 @@
+.page { min-height: 100dvh; display: grid; grid-template-columns: minmax(0, 1fr) 560px; background: var(--c-surface); }
+.left { display: flex; flex-direction: column; padding: 36px 56px; }
+.form { margin: auto 0; width: 100%; max-width: 420px; align-self: center; }
+.aside { background: var(--c-ink); color: #fff; padding: 56px; display: flex; flex-direction: column; justify-content: flex-end; gap: 14px; }
+.card { background: #141c2e; border: 1px solid #26304a; border-radius: 14px; padding: 16px 18px; max-width: 400px; }
+.tag { font-size: var(--fs-xs); color: #9aa8c0; }
+.big { font-size: 30px; font-weight: 750; letter-spacing: -0.02em; line-height: 1.2; margin-top: 28px; color: #fff; }
+.googleFake { width: 100%; height: 44px; display: flex; align-items: center; justify-content: center; gap: 10px; border: 1px solid #dadce0; border-radius: 6px; background: #fff; font-weight: 500; color: #3c4043; font-size: 15px; }
+.googleFake:hover { background: #f8faff; border-color: #d2e3fc; }
+@media (max-width: 1023px) { .page { grid-template-columns: 1fr; } .aside { display: none; } .left { padding: 24px 20px; } }

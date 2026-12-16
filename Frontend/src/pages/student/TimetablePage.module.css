@@ -1,0 +1,14 @@
+.grid { display: grid; grid-template-columns: 56px repeat(6, minmax(0, 1fr)); position: relative; }
+.dayHead { padding: 10px; font-size: var(--fs-sm); font-weight: 600; color: #334155; border-bottom: 1px solid var(--c-line); }
+.today { color: var(--c-brand-700); }
+.timeCol { font-size: var(--fs-xs); color: var(--c-subtle); padding: 2px 8px; border-top: 1px solid var(--c-line-2); font-variant-numeric: tabular-nums; }
+.cell { border-top: 1px solid var(--c-line-2); border-left: 1px solid var(--c-line-2); }
+.cellToday { background: #fafbff; }
+.event { position: absolute; border-radius: 6px; padding: 5px 8px; font-size: 12px; line-height: 1.3; overflow: hidden; border-left: 3px solid; }
+.nowLine { position: absolute; left: 56px; right: 0; height: 2px; background: var(--c-danger-fill); z-index: 2; }
+.nowLine::before { content: ''; position: absolute; left: -5px; top: -4px; width: 10px; height: 10px; border-radius: 50%; background: var(--c-danger-fill); }
+.dayPick { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; }
+.dayBtn { flex: none; width: 54px; height: 58px; border-radius: 12px; border: 1px solid var(--c-control); background: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 12px; color: var(--c-text-2); }
+.dayBtn strong { font-size: 16px; color: var(--c-ink); }
+.dayBtn[aria-pressed='true'] { background: var(--c-ink); border-color: var(--c-ink); color: #fff; }
+.dayBtn[aria-pressed='true'] strong { color: #fff; }
